@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Productivity Companion",
+  "description": "An AI-powered productivity assistant that proactively plans tasks, generates flashcards, tracks Pomodoro sessions, and takes structured notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
